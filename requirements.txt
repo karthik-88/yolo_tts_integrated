@@ -1,0 +1,13 @@
+opencv-python
+numpy
+ultralytics
+pillow
+pytesseract
+paddleocr
+llama-cpp-python
+vosk
+sounddevice
+PyAudio
+coqui-tts
+pycoral
+tflite-runtime
